@@ -73,7 +73,7 @@ export function Header() {
               key={link.to}
               to={link.to}
               activeOptions={{ exact: link.exact }}
-              className="text-sm font-medium tracking-wide transition-colors hover:opacity-70"
+              className="nav-link text-sm font-medium tracking-wide transition-colors"
               activeProps={{ style: { color: 'var(--clay)' } }}
               style={{ color: 'var(--ink-soft)' }}
             >
@@ -204,5 +204,4 @@ export function Header() {
       </div>
     </header>
   )
-              }
-          
+}
