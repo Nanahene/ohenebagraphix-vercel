@@ -70,6 +70,10 @@ export const siteConfig = {
       number: '0533 021 050',
       name: 'Abigail Ababio',
     },
+    telecel: {
+      number: '0503 367 107',
+      name: 'Prince Adjei - Addo',
+    },
     bank: {
       bankName: 'Ecobank',
       accountName: 'Prince Adjei - Addo',
@@ -122,4 +126,4 @@ export const siteConfig = {
 export function whatsappLink(message?: string) {
   const base = `https://wa.me/${siteConfig.whatsappNumber}`
   return message ? `${base}?text=${encodeURIComponent(message)}` : base
-        }
+}
