@@ -76,22 +76,64 @@ function Pricing() {
         <p className="mt-2 text-sm leading-relaxed" style={{ color: 'var(--ink-soft)' }}>
           For clients in Ghana and abroad, payment can be made by Mobile Money or bank transfer.
         </p>
-        <div className="mt-5 grid gap-5 sm:grid-cols-2">
+        <div className="mt-6 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest" style={{ color: 'var(--clay-dark)' }}>
-              Mobile Money
-            </p>
-            <p className="mt-2 text-sm" style={{ color: 'var(--ink-soft)' }}>
+            <div className="flex items-center gap-3">
+              <img
+                src="/images/brand/mtn-logo.webp"
+                alt="MTN MoMo logo"
+                width={40}
+                height={40}
+                loading="lazy"
+                className="h-10 w-auto rounded-lg"
+              />
+              <p className="text-xs font-semibold uppercase tracking-widest" style={{ color: 'var(--clay-dark)' }}>
+                MTN Mobile Money
+              </p>
+            </div>
+            <p className="mt-3 text-sm leading-relaxed" style={{ color: 'var(--ink-soft)' }}>
               Number: {siteConfig.payment.momo.number}
               <br />
               Name: {siteConfig.payment.momo.name}
             </p>
           </div>
+
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest" style={{ color: 'var(--clay-dark)' }}>
-              Bank Transfer
+            <div className="flex items-center gap-3">
+              <img
+                src="/images/brand/telecel-logo.webp"
+                alt="Telecel Cash logo"
+                width={68}
+                height={40}
+                loading="lazy"
+                className="h-10 w-auto rounded-lg"
+              />
+              <p className="text-xs font-semibold uppercase tracking-widest" style={{ color: 'var(--clay-dark)' }}>
+                Telecel Cash
+              </p>
+            </div>
+            <p className="mt-3 text-sm leading-relaxed" style={{ color: 'var(--ink-soft)' }}>
+              Number: {siteConfig.payment.telecel.number}
+              <br />
+              Name: {siteConfig.payment.telecel.name}
             </p>
-            <p className="mt-2 text-sm" style={{ color: 'var(--ink-soft)' }}>
+          </div>
+
+          <div>
+            <div className="flex items-center gap-3">
+              <img
+                src="/images/brand/ecobank-logo.webp"
+                alt="Ecobank logo"
+                width={58}
+                height={40}
+                loading="lazy"
+                className="h-10 w-auto rounded-lg"
+              />
+              <p className="text-xs font-semibold uppercase tracking-widest" style={{ color: 'var(--clay-dark)' }}>
+                Bank Transfer
+              </p>
+            </div>
+            <p className="mt-3 text-sm leading-relaxed" style={{ color: 'var(--ink-soft)' }}>
               Bank: {siteConfig.payment.bank.bankName}
               <br />
               Account Name: {siteConfig.payment.bank.accountName}
@@ -145,4 +187,4 @@ function Pricing() {
       </Reveal>
     </div>
   )
-}
+    }
